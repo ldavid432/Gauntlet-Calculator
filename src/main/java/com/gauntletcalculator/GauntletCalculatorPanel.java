@@ -299,9 +299,8 @@ public class GauntletCalculatorPanel extends PluginPanel {
             case 3:
                 weaponCount += 1;
             case 2:
-                shardCount += 60;
+                shardCount += 50;
             case 1:
-                shardCount += 20;
                 frameCount += 1;
             default:
                 break;
@@ -311,9 +310,8 @@ public class GauntletCalculatorPanel extends PluginPanel {
             case 3:
                 weaponCount += 1;
             case 2:
-                shardCount += 60;
+                shardCount += 50;
             case 1:
-                shardCount += 20;
                 frameCount += 1;
             default:
                 break;
@@ -321,17 +319,17 @@ public class GauntletCalculatorPanel extends PluginPanel {
         //helm
         switch (helmCombo.getSelectedIndex()) {
             case 3:
-                shardCount += 80;
+                shardCount += 100;
                 oreCount += 2;
                 phrenCount += 2;
                 linumCount += 2;
             case 2:
-                shardCount += 60;
+                shardCount += 50;
                 oreCount += 1;
                 phrenCount += 1;
                 linumCount += 1;
             case 1:
-                shardCount += 40;
+                shardCount += 50;
                 oreCount += 1;
                 phrenCount += 1;
                 linumCount += 1;
@@ -342,17 +340,17 @@ public class GauntletCalculatorPanel extends PluginPanel {
         //chest
         switch (chestCombo.getSelectedIndex()) {
             case 3:
-                shardCount += 80;
+                shardCount += 100;
                 oreCount += 2;
                 phrenCount += 2;
                 linumCount += 2;
             case 2:
-                shardCount += 60;
+                shardCount += 100;
                 oreCount += 2;
                 phrenCount += 2;
                 linumCount += 2;
             case 1:
-                shardCount += 40;
+                shardCount += 50;
                 oreCount += 1;
                 phrenCount += 1;
                 linumCount += 1;
@@ -363,17 +361,17 @@ public class GauntletCalculatorPanel extends PluginPanel {
         //legs
         switch (legsCombo.getSelectedIndex()) {
             case 3:
-                shardCount += 80;
+                shardCount += 100;
                 oreCount += 2;
                 phrenCount += 2;
                 linumCount += 2;
             case 2:
-                shardCount += 60;
+                shardCount += 50;
                 oreCount += 1;
                 phrenCount += 1;
                 linumCount += 1;
             case 1:
-                shardCount += 40;
+                shardCount += 50;
                 oreCount += 1;
                 phrenCount += 1;
                 linumCount += 1;
